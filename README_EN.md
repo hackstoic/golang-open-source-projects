@@ -2,7 +2,7 @@
 
 A curated Go open source project catalog for English readers. This refreshed list no longer tries to be exhaustive; it prioritizes projects that are still maintained, have clear community recognition, and are useful for learning or technology selection, with additional coverage for AI Agent projects.
 
-Current version includes **77** projects across **10** topics; the latest maintenance status review was completed on **2026-03-06**.
+Current version includes **78** projects across **10** topics; the latest maintenance status review was completed on **2026-03-06**.
 
 - [Chinese version](README.md)
 - [Category and maintenance policy](docs/category-and-maintenance-policy.md)
@@ -26,7 +26,7 @@ Current version includes **77** projects across **10** topics; the latest mainte
 
 | Category | Focus | Projects |
 | --- | --- | --- |
-| AI / Agent | LLM application frameworks, MCP, model runtimes, and vector capabilities | 8 |
+| AI / Agent | LLM application frameworks, MCP, model runtimes, and vector capabilities | 9 |
 | Cloud Native and Containers | Container runtimes, orchestration, registries, and cluster platforms | 8 |
 | Service Governance and Platform Engineering | PaaS, service governance, CI/CD, messaging, and async jobs | 12 |
 | Data Storage and Search | Databases, distributed storage, search, and data access ecosystems | 10 |
@@ -51,6 +51,7 @@ LLM application frameworks, MCP, model runtimes, and vector capabilities
 | [mudler/LocalAGI](https://github.com/mudler/LocalAGI) | An agent platform for local models with an emphasis on tool calling and autonomous workflows. |
 | [weaviate/weaviate](https://github.com/weaviate/weaviate) | A vector database written in Go for RAG, retrieval, and agent memory. |
 | [pardnchiu/Agenvoy](https://github.com/pardnchiu/Agenvoy) | An agent platform written in Go with Python/JavaScript tool interfaces, error memory, and automatic correction. |
+| [ai-dashboad/ai-panel](https://github.com/ai-dashboad/ai-panel) | A self-hosted AI API gateway and billing platform in Go/Kratos: one OpenAI / Anthropic-compatible endpoint, upstream key pool, per-customer keys, balances, and metered usage. |
 
 ## Cloud Native and Containers
 

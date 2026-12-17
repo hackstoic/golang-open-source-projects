@@ -59,6 +59,11 @@
           "name": "Agenvoy",
           "repo": "pardnchiu/Agenvoy",
           "desc": "Go 编写的 Agent 平台，提供 Py/Js 工具接口、错误记忆与自动修正能力。"
+        },
+        {
+          "name": "AI Panel",
+          "repo": "ai-dashboad/ai-panel",
+          "desc": "Go/Kratos 实现的自部署 AI API 网关与计费平台，统一 OpenAI / Anthropic 入口，支持上游密钥池、客户密钥、余额与用量结算。"
         }
       ]
     },
