@@ -146,6 +146,7 @@ Web frameworks, server-side components, and realtime interaction
 | [valyala/fasthttp](https://github.com/valyala/fasthttp) | A highly representative high-performance HTTP implementation in Go. |
 | [tus/tusd](https://github.com/tus/tusd) | A server implementation for resumable file uploads. |
 | [mattermost/mattermost](https://github.com/mattermost/mattermost) | A representative large Go web application and a good reference for real-world business system organization. |
+| [sklinkert/go-ddd](https://github.com/sklinkert/go-ddd) | Production-grade Go DDD and CQRS project template with value objects, idempotent commands, transactional outbox, and a step-by-step tutorial. |
 
 ## Data Processing and Machine Learning
 
