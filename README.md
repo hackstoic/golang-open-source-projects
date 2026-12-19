@@ -146,6 +146,7 @@ Web 框架、服务端组件与实时交互能力
 | [valyala/fasthttp](https://github.com/valyala/fasthttp) | Go 里非常有代表性的高性能 HTTP 实现。 |
 | [tus/tusd](https://github.com/tus/tusd) | 断点续传文件上传服务端实现。 |
 | [mattermost/mattermost](https://github.com/mattermost/mattermost) | 大型 Go Web 应用的代表项目, 适合看真实业务系统的工程组织方式。 |
+| [sklinkert/go-ddd](https://github.com/sklinkert/go-ddd) | 生产级 Go DDD 与 CQRS 项目模板，涵盖值对象、幂等命令、事务性发件箱模式以及分步实战教程。 |
 
 ## 数据处理与机器学习
 
