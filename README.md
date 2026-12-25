@@ -183,6 +183,7 @@ ML、NLP、爬虫与数据处理
 | --- | --- |
 | [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum) | 以太坊客户端 geth 的官方实现。 |
 | [hyperledger/fabric](https://github.com/hyperledger/fabric) | 企业级联盟链平台的代表项目。 |
+| [NyxSynth/nyxsynth-pqc-x402-bench](https://github.com/NyxSynth/nyxsynth-pqc-x402-bench) | 零依赖 Go 1.27 后量子密码（NIST FIPS 203/204）与 HTTP 402 微支付基准测试及本地测试网实现。 |
 
 ## 维护说明
 
