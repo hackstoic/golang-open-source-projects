@@ -26,16 +26,16 @@ Current version includes **77** projects across **10** topics; the latest mainte
 
 | Category | Focus | Projects |
 | --- | --- | --- |
-| AI / Agent | LLM application frameworks, MCP, model runtimes, and vector capabilities | 8 |
-| Cloud Native and Containers | Container runtimes, orchestration, registries, and cluster platforms | 8 |
-| Service Governance and Platform Engineering | PaaS, service governance, CI/CD, messaging, and async jobs | 12 |
-| Data Storage and Search | Databases, distributed storage, search, and data access ecosystems | 10 |
-| Observability | Metrics, dashboards, alerting, and runtime health checks | 6 |
-| Networking and Security | Gateways, load balancing, proxies, traffic debugging, and network tools | 6 |
-| Web Development and Applications | Web frameworks, server-side components, and realtime interaction | 11 |
-| Data Processing and Machine Learning | ML, NLP, crawlers, and data processing | 6 |
-| Developer Tools and Core Libraries | Developer productivity, testing, terminal UI, and core libraries | 8 |
-| Blockchain | Maintained and highly influential Go blockchain projects | 2 |
+| [AI / Agent](#ai--agent) | LLM application frameworks, MCP, model runtimes, and vector capabilities | 8 |
+| [Cloud Native and Containers](#cloud-native-and-containers) | Container runtimes, orchestration, registries, and cluster platforms | 8 |
+| [Service Governance and Platform Engineering](#service-governance-and-platform-engineering) | PaaS, service governance, CI/CD, messaging, and async jobs | 12 |
+| [Data Storage and Search](#data-storage-and-search) | Databases, distributed storage, search, and data access ecosystems | 10 |
+| [Observability](#observability) | Metrics, dashboards, alerting, and runtime health checks | 6 |
+| [Networking and Security](#networking-and-security) | Gateways, load balancing, proxies, traffic debugging, and network tools | 6 |
+| [Web Development and Applications](#web-development-and-applications) | Web frameworks, server-side components, and realtime interaction | 11 |
+| [Data Processing and Machine Learning](#data-processing-and-machine-learning) | ML, NLP, crawlers, and data processing | 6 |
+| [Developer Tools and Core Libraries](#developer-tools-and-core-libraries) | Developer productivity, testing, terminal UI, and core libraries | 8 |
+| [Blockchain](#blockchain) | Maintained and highly influential Go blockchain projects | 2 |
 
 ## AI / Agent
 

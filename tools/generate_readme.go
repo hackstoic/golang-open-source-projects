@@ -73,14 +73,11 @@ func main() {
 	b.WriteString("\n## 分类导航\n\n")
 	b.WriteString("| 分类 | 关注点 | 项目数 |\n")
 	b.WriteString("| --- | --- | --- |\n")
+	// GitHub drops the slash in "AI / Agent" but keeps both spaces as hyphens.
+	anchorReplacer := strings.NewReplacer("/", "", " ", "-")
 	for _, category := range data.Categories {
-		b.WriteString("| ")
-		b.WriteString(category.Name)
-		b.WriteString(" | ")
-		b.WriteString(category.Summary)
-		b.WriteString(" | ")
-		b.WriteString(fmt.Sprintf("%d", len(category.Projects)))
-		b.WriteString(" |\n")
+		anchor := anchorReplacer.Replace(strings.ToLower(category.Name))
+		fmt.Fprintf(&b, "| [%s](#%s) | %s | %d |\n", category.Name, anchor, category.Summary, len(category.Projects))
 	}
 
 	for _, category := range data.Categories {
